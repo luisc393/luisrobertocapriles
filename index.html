@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Roberto Capriles</title>
+<meta name="claude:search" content="Borrador de sitio web personal de un entrenador internacional de tenis. Presenta su método en cuatro pilares (técnica, táctica, físico y mente), servicios, trayectoria y contacto. Estilo cartel deportivo en verde pista con retrato circular, líneas de cancha y amarillo pelota.">
+<meta name="description" content="Luis Roberto Capriles, entrenador internacional de tenis: técnica, táctica, preparación física y coaching mental. Clases privadas, planes de competición y travel coach.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Luis Roberto Capriles · Entrenador internacional de tenis">
+<meta property="og:image" content="https://luisrobertocapriles.com/img/luis-roberto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--clay:#1f8a5e;--ball:#d8f033;--acc:light-dark(#1f8a5e,#5cc896);
+--bg:light-dark(#f7faf8,#0c1712);--ink:light-dark(#10201a,#e9f3ee);--mute:light-dark(#4b5e56,#a9bdb4);
+--card:light-dark(#ffffff,#13231c);--line:light-dark(#dbe7e1,#24392f);--deep:#0f3526}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:700}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:26px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.draft{background:var(--ball);color:#1d1714;font-size:14px;text-align:center;padding:8px 16px}
+nav{position:sticky;top:0;z-index:5;background:light-dark(#fff,#0c1712);color:var(--ink);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .logo{display:flex;align-items:center;gap:10px;font:700 22px "Barlow Condensed",sans-serif;text-decoration:none;margin-right:auto}
+nav .mark{width:34px;height:34px;border:2px dashed #ffffff88;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#ffffffaa}
+nav .logo img{width:36px;height:36px}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 10px;font-size:15px;opacity:.85;border-radius:6px}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;color:var(--acc);background:light-dark(#eaf3ee,#16271f)}
+.hero{background:var(--clay);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800}
+.hero .role{font:600 clamp(20px,2.4vw,26px) "Barlow Condensed",sans-serif;margin-bottom:18px;color:var(--ball)}
+.hero p{font-size:18px;color:#fff}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.p{background:var(--ball);border-color:var(--ball);color:#1d1714}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;font-size:15px}
+.facts b{display:block;font:700 30px "Barlow Condensed",sans-serif;color:#fff}
+.court{width:100%;height:auto;filter:drop-shadow(0 20px 30px #0003)}
+.ph{border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;padding:16px;background:repeating-linear-gradient(135deg,transparent 0 14px,light-dark(#e8f1ec,#16271f) 14px 28px)}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:start}
+.about .ph{aspect-ratio:4/5}
+.lead{font-size:19px}
+.pillars{background:var(--deep);color:#f3ece6}
+.pillars .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:28px;background:#ffffff22;border-radius:16px;overflow:hidden}
+.pil{background:var(--deep);padding:28px 24px}
+.pil svg{width:48px;height:48px;margin-bottom:14px}
+.pil h3{color:var(--ball)}
+.pil p{color:#cfe3d9;font-size:15.5px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.s .for{font-size:14px;color:var(--acc);font-weight:600;margin-bottom:6px}
+.s p{font-size:15.5px;color:var(--mute);margin:0}
+.s.prop{border-style:dashed}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.tray{background:light-dark(#eaf3ee,#10201a)}
+.tl{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl .y{font:700 24px "Barlow Condensed",sans-serif;color:var(--acc)}
+.tl b{display:block;font-size:17px}
+.tl span{color:var(--mute);font-size:15px}
+.edu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.edu div{background:var(--card);border-radius:12px;padding:18px;border:1px solid var(--line);font-size:15px}
+.edu b{display:block;font:700 20px "Barlow Condensed",sans-serif}
+.quote{background:var(--clay);color:#fff}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+blockquote{margin:0;font:600 clamp(22px,2.6vw,30px)/1.25 "Barlow Condensed",sans-serif}
+blockquote footer{font:400 15px Inter,sans-serif;margin-top:12px;opacity:.9}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.gal .ph{aspect-ratio:4/3}
+.gal .ph:first-child{grid-row:span 2;aspect-ratio:auto}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+form{display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--clay);outline-offset:1px}
+button{font:600 16px Inter,sans-serif;min-height:48px;border-radius:999px;border:0;background:var(--clay);color:#fff;cursor:pointer;padding:0 24px;justify-self:start}
+button:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+#ok{font-size:15px;color:var(--acc);font-weight:600;min-height:1.5em}
+.ways{display:grid;gap:12px;margin-top:20px}
+.ways div{padding:16px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+footer.site{background:var(--deep);color:#d8cdc4;font-size:14px}
+footer.site .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer.site a{color:#fff}
+@media(max-width:900px){.badge{aspect-ratio:auto;order:2}.hero,.about,.contact,.qs{grid-template-columns:minmax(0,1fr)}.pillars .grid,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pillars .grid,.svc,.edu,.gal{grid-template-columns:minmax(0,1fr)}.gal .ph:first-child{grid-row:auto;aspect-ratio:4/3}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}nav .links{width:100%}}
+@media(prefers-reduced-motion:no-preference){.ballg{animation:b 3.2s ease-in-out infinite}@keyframes b{50%{transform:translate(-18px,-26px)}}}
+</style>
+<style>
+.hero .pic{position:relative;display:grid;place-items:center}
+.hero .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .pic img{position:relative;width:min(78%,440px);aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 24px 50px #0004}
+.hero .pic .tag{position:absolute;right:6%;bottom:8%;background:var(--ball);color:#10201a;font:700 20px "Barlow Condensed",sans-serif;padding:8px 16px;border-radius:999px}
+.badge{background:var(--clay);color:#fff;border-radius:20px;aspect-ratio:4/5;display:grid;place-content:center;justify-items:center;gap:6px;padding:24px;text-align:center}
+.badge img{width:min(60%,220px);background:#fff;border-radius:28px;padding:18px}
+.badge p{font:700 34px "Barlow Condensed",sans-serif;margin:16px 0 0;color:#fff}
+.badge span{opacity:.9}
+.players{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;align-items:baseline;gap:14px}
+.pl b{font:800 40px "Barlow Condensed",sans-serif;color:var(--acc);flex:none;min-width:2.2em}
+.pl span{display:block;font-weight:600}
+.pl small{color:var(--mute);font-size:14px}
+.ment{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ment span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600}
+.vals{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;font:700 clamp(26px,3.4vw,40px) "Barlow Condensed",sans-serif}
+.vals span:nth-child(odd){color:var(--ball)}
+.countries{color:var(--mute);font-size:15px}
+@media(max-width:900px){.players{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .pic{min-height:340px}}
+@media(max-width:600px){.players{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#inicio"><img src="img/logo.svg" alt="">Luis Roberto Capriles</a>
+  <div class="links scroll">
+    <a href="#sobre">Sobre mí</a><a href="#metodo">Método</a><a href="#servicios">Servicios</a><a href="#jugadores">Jugadores</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<header class="hero band" id="inicio">
+  <div>
+    <div class="role">Entrenador internacional de tenis</div>
+    <h1>Luis Roberto Capriles</h1>
+    <p>Entreno al jugador completo: la técnica en la pista, el cuerpo que la sostiene y la cabeza que decide en los puntos importantes. Un plan propio para cada jugador, de la clase privada a la gira internacional.</p>
+    <div class="btns"><a class="btn p" href="#contacto">Reservar una evaluación</a><a class="btn" href="#metodo">Conocer el método</a></div>
+    <div class="facts">
+      <div><b>N.º 1</b>de Venezuela sub-18</div>
+      <div><b>50+</b>semanas de gira</div>
+      <div><b>20+</b>países</div>
+      <div><b>2015</b>entrenando desde</div>
+    </div>
+  </div>
+  <div class="pic">
+    <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <g fill="none" stroke="#ffffff38" stroke-width="3">
+        <rect x="120" y="10" width="360" height="580"/>
+        <path d="M165 10V590M435 10V590M165 160H435M165 440H435M300 160V440"/>
+        <path d="M110 300H490" stroke-dasharray="10 8"/>
+      </g>
+    </svg>
+    <img src="img/luis-roberto.jpg" alt="Luis Roberto Capriles en una pista de tenis">
+    <span class="tag">Travel coach</span>
+  </div>
+</header>
+
+<section class="band" id="sobre">
+  <div class="in about">
+    <div class="badge"><img src="img/logo.svg" alt="Logo de Luis Roberto Capriles"><p>Tenis con propósito</p><span>Español · English</span></div>
+    <div>
+      <h2>Del número uno junior al banquillo internacional</h2>
+      <p class="lead">Luis Roberto Capriles fue número 1 de Venezuela en la categoría de 18 años (2012–2013), llegó al puesto 553 del ranking ITF junior y jugó torneos profesionales. Entrena desde 2015 y da clases en español e inglés.</p>
+      <p>Se formó como entrenador en el Altamira Tennis Club de Caracas de la mano de Carlos Claverie, uno de los grandes jugadores de la época de oro del tenis venezolano en los años 90. Allí fue director de alta competición entre 2018 y 2021. Después fue Head Pro del Caracas Sports Club, con clases para adultos y un programa de alta competición.</p>
+      <p>Hoy trabaja como entrenador privado y travel coach de jugadores venezolanos y extranjeros, con experiencia en el circuito ITF Junior, el ITF Pro Circuit y el Challenger Tour. Su meta es acompañar a jugadores con potencial de llegar lejos en el circuito ITF, ATP y WTA, sin perder de vista a la persona que hay detrás de cada jugador.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band pillars" id="metodo">
+  <div class="in">
+    <h2>Un método, cuatro pilares</h2>
+    <p style="color:#cfe3d9">Cada jugador recibe un plan que trabaja las cuatro áreas a la vez. Lo que se mejora en una se nota en las otras.</p>
+    <div class="grid">
+      <div class="pil">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#d8f033" stroke-width="3" stroke-linecap="round"><ellipse cx="20" cy="18" rx="12" ry="14"/><path d="M28 28l14 14M12 12l16 12M10 20l18-6"/></svg>
+        <h3>Técnica</h3><p>Golpes eficientes y repetibles: saque, resto, derecha, revés, red. Corrección con vídeo y ejercicios que crean hábitos.</p>
+      </div>
+      <div class="pil">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#d8f033" stroke-width="3" stroke-linecap="round"><rect x="6" y="4" width="36" height="40" rx="2"/><path d="M6 24h36M16 14l6 6M22 14l-6 6M30 32a4 4 0 1 0 0 .1"/></svg>
+        <h3>Táctica</h3><p>Leer al rival, construir los puntos y tener un plan A y un plan B. Situaciones de partido, no solo canastos de bolas.</p>
+      </div>
+      <div class="pil">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#d8f033" stroke-width="3" stroke-linecap="round"><path d="M4 24h6M38 24h6M10 16v16M38 16v16M14 20v8M34 20v8M14 24h20"/></svg>
+        <h3>Físico</h3><p>Velocidad, potencia, resistencia y movilidad pensadas para el tenis, con prevención de lesiones y recuperación.</p>
+      </div>
+      <div class="pil">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#d8f033" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="2" fill="#d8f033"/></svg>
+        <h3>Mente</h3><p>Coaching para competir: rutinas entre puntos, manejo de la presión y la frustración, confianza y objetivos claros.</p>
+      </div>
+    </div>
+    <h3 style="color:#fff;margin-top:36px">Tenis con propósito</h3>
+    <div class="vals" aria-label="Valores"><span>Responsabilidad</span><span>Honestidad</span><span>Disciplina</span><span>Calidad</span><span>Confianza</span></div>
+  </div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="in">
+    <h2>Servicios</h2>
+    <p>Desde una clase suelta hasta una temporada completa de torneos.</p>
+    <div class="svc">
+      <div class="s"><div class="for">Todos los niveles</div><h3>Clases privadas</h3><p>Sesiones individuales o en pareja con un objetivo claro por sesión y seguimiento de progreso.</p></div>
+      <div class="s"><div class="for">Juniors con proyección</div><h3>Plan de competición</h3><p>Plan de entrenamiento y calendario de torneos ITF y nacionales, con comunicación constante con la familia y reuniones de balance en Semana Santa, julio y diciembre.</p></div>
+      <div class="s"><div class="for">Jugadores ITF, ATP y WTA</div><h3>Travel coach</h3><p>Viajes como entrenador a torneos: preparación de partidos, análisis del rival, calentamiento y revisión después de cada partido.</p></div>
+      <div class="s"><div class="for">Jugadores de competición</div><h3>Preparación física para tenis</h3><p>Programas de fuerza, velocidad y movilidad, en pista o en gimnasio, coordinados con el plan técnico.</p></div>
+      <div class="s"><div class="for">Jugadores y padres</div><h3>Coaching mental</h3><p>Herramientas para competir con la cabeza fría y orientación a padres para acompañar sin presionar.</p></div>
+      <div class="s"><div class="for">Jugadores de otras ciudades</div><h3>Seguimiento a distancia</h3><p>Análisis de vídeo de partidos y entrenamientos, y planes semanales para jugadores de otras ciudades.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tray" id="jugadores">
+  <div class="in">
+    <h2>Jugadores que ha entrenado</h2>
+    <p>Algunos de los jugadores venezolanos e internacionales con los que ha trabajado, con su mejor ranking.</p>
+    <div class="players">
+      <div class="pl"><b>52</b><div><span>Lorenzo Claverie</span><small>ITF junior · hoy en la Copa Davis</small></div></div>
+      <div class="pl"><b>79</b><div><span>Juan Zabala</span><small>ITF junior · Ecuador</small></div></div>
+      <div class="pl"><b>182</b><div><span>Rafael Abdul</span><small>ITF junior</small></div></div>
+      <div class="pl"><b>239</b><div><span>Francisco Sinopoli</span><small>ITF junior</small></div></div>
+      <div class="pl"><b>271</b><div><span>Diego González</span><small>ITF junior</small></div></div>
+      <div class="pl"><b>301</b><div><span>Mark Dancuart</span><small>ITF junior · Perú</small></div></div>
+      <div class="pl"><b>431</b><div><span>Rodrigo Crespo</span><small>ITF junior · Costa Rica</small></div></div>
+    </div>
+    <p class="note">Mejor ranking ITF junior de cada jugador. También ha viajado con Luis Iriarte, Cristian Pérez, Andrés González, Sebastián Pino, Luis Baumeister, Mateo Navarro, Jamil Racho, Mariángel Estrella, Anarella Brito, Samuel Brito y Ronald González.</p>
+    <h3 style="margin-top:36px">Sus mentores</h3>
+    <div class="ment"><span>Carlos Claverie</span><span>Harold Castillo</span><span>Gerard Ianiccelli</span><span>Alexander Álvarez</span><span>Miguel Cicenia</span></div>
+  </div>
+</section>
+
+<section class="band" id="trayectoria">
+  <div class="in">
+    <h2>Trayectoria</h2>
+    <ul class="tl">
+      <li><div class="y">Junior</div><div><b>N.º 1 de Venezuela en 18 años (2012–2013)</b><span>Torneos ITF junior en Venezuela, El Salvador y Guatemala, y torneos profesionales en Venezuela.</span></div></li>
+      <li><div class="y">2015</div><div><b>Comienza a entrenar</b><span>Clases privadas en el Caracas Sports Club y trabajo en el Altamira Tennis Club con Carlos Claverie.</span></div></li>
+      <li><div class="y">2018–2021</div><div><b>Director de alta competición, Altamira Tennis Club</b><span>Responsable del grupo de competición del club.</span></div></li>
+      <li><div class="y">2022</div><div><b>Gira europea con Lorenzo Claverie</b><span>Seis semanas de torneos Future y Challenger en Italia y Montenegro.</span></div></li>
+      <li><div class="y">2022–2025</div><div><b>Head Pro, Caracas Sports Club</b><span>Clases para adultos y programa de alta competición.</span></div></li>
+      <li><div class="y">Hoy</div><div><b>Entrenador privado y travel coach</b><span>Clases privadas, planes de competición y giras.</span></div></li>
+    </ul>
+    <p class="countries" style="margin-top:20px"><b>Más de 50 semanas de gira en más de 20 países:</b> República Dominicana, Guadalupe, Martinica, Cuba, Santa Lucía, San Vicente, Trinidad y Tobago, Puerto Rico, Aruba, Colombia, Ecuador, El Salvador, Guatemala, México, Estados Unidos, Costa Rica, Suiza, República Checa, Países Bajos, Italia y Montenegro.</p>
+    <div class="edu">
+      <div><b>Certificado ITF</b>Entrenador certificado por la Federación Internacional de Tenis (Nivel 1, 2019)</div>
+      <div><b>ITF Academy</b>Formación continua en línea</div>
+      <div><b>GPTCA</b>Asistente a la 1.ª y 3.ª World Tennis Conference</div>
+      <div><b>Universidad Monteávila</b>Licenciado en Administración de Empresas (2018)</div>
+    </div>
+  </div>
+</section>
+
+<section class="band quote">
+  <div class="in qs">
+    <blockquote>«Además de ser un gran entrenador, es un buen amigo que siempre está ahí para mí.»<footer>Lorenzo Claverie, jugador ATP</footer></blockquote>
+    <blockquote>«Un entrenador excepcional y un profesional comprometido.»<footer>Padre de una jugadora junior</footer></blockquote>
+  </div>
+</section>
+
+<section class="band" id="galeria" hidden>
+  <div class="in">
+    <h2>En la pista</h2>
+    <div class="gal">
+      <div class="ph">Foto principal: entrenando con un jugador</div>
+      <div class="ph">Foto de torneo o gira</div>
+      <div class="ph">Trabajo físico</div>
+      <div class="ph">Charla con el jugador</div>
+      <div class="ph">Con jugadores que ha entrenado</div>
+    </div>
+  </div>
+</section>
+
+<section class="band tray" id="contacto">
+  <div class="in contact">
+    <div>
+      <h2>Más que un deporte, una inversión</h2>
+      <p>Cuéntame tu nivel, tus objetivos y desde dónde escribes. La primera conversación sirve para conocerte y proponerte un plan.</p>
+      <div class="ways">
+        <div><b>WhatsApp</b><br>Número por colocar</div>
+        <div><b>Correo</b><br><a href="mailto:luisrobertocapriles@gmail.com">luisrobertocapriles@gmail.com</a></div>
+        <div><b>Instagram</b><br><a href="https://www.instagram.com/luisrobertocapriles/">@luisrobertocapriles</a></div>
+      </div>
+    </div>
+    <form id="f">
+      <label for="n">Nombre<input id="n" required autocomplete="name"></label>
+      <label for="p">Soy
+        <select id="p"><option>Jugador o jugadora</option><option>Padre o madre de un junior</option><option>Club o academia</option></select>
+      </label>
+      <label for="s">Me interesa
+        <select id="s"><option>Clases privadas</option><option>Plan de competición</option><option>Travel coach</option><option>Preparación física</option><option>Coaching mental</option></select>
+      </label>
+      <label for="m">Mensaje<textarea id="m" rows="4"></textarea></label>
+      <button type="submit">Escribir por correo</button>
+      <div id="ok" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="site band">
+  <div class="in">
+    <span>© 2026 Luis Roberto Capriles · Entrenador internacional de tenis</span>
+    <span><a href="https://www.instagram.com/luisrobertocapriles/">Instagram</a> · <a href="https://casacapriles.com">Casa Capriles</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const f=document.getElementById('f'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const b=`Nombre: ${v('n')}\nSoy: ${v('p')}\nMe interesa: ${v('s')}\n\n${v('m')}`;location.href='mailto:luisrobertocapriles@gmail.com?subject='+encodeURIComponent('Consulta desde la web: '+v('s'))+'&body='+encodeURIComponent(b);ok.textContent='Se abrirá tu correo con el mensaje listo. Si no se abre, escribe a luisrobertocapriles@gmail.com';});
+}
+</script>
+</body>
+</html>
